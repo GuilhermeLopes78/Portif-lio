@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Guilherme Lopes | Portifólio</title>
+  </head>
+  <body>
+    <div class="particulas"></div>
+
+    <nav class="navegacao">
+      <ul class="menu">
+        <li>
+          <a href="#Inicio" class="menu-link">Início</a>
+        </li>
+
+        <li>
+          <a href="#Sobre" class="menu-link">Sobre</a>
+        </li>
+
+        <li>
+          <a href="#Projetos" class="menu-link">Projetos</a>
+        </li>
+
+        <li>
+          <a href="#Contato" class="menu-link">Contato</a>
+        </li>
+
+
+      </ul>
+    </nav>
+
+    <main id="Inicio" class="cabecalho">
+      <img
+        src="src/Foto de perfil.jpg"
+        alt="Foto de Guilherme"
+        class="foto-perfil"
+      />
+
+      <h1>Guilherme Lopes</h1>
+
+      <p class="cabecalho-sub-titulo">Analista de Dados</p>
+    </main>
+
+    <section id="Sobre" class="Sobre">
+      <h2 class="sobre-titulo">Sobre Mim</h2>
+
+      <div class="sobre-caixa">
+        <p class="sobre-paragrafo">
+          Olá, sou um Profissional com experiência nas áreas Administrativa,
+          Logística e Análise de Dados, atuando no controle operacional de
+          frotas, gestão de inventários e geração de relatórios estratégicos que
+          apoiam a tomada de decisão gerencial. Atualmente, desempenho a função
+          de Analista Administrativo / Logística na Rodonaves, sendo responsável
+          pelo acompanhamento das frotas no Centro de Transferência de Cargas
+          (CTC) por meio do sistema TMS e do rastreador Atlas, além da
+          atualização e análise de indicadores operacionais no Power BI. Possuo
+          sólida vivência na gestão de inventários (rotativos, gerais e
+          cíclicos), com análises quantitativas e qualitativas que identificam
+          padrões e subsidiam planos de ação estratégicos. Destaco-me pela
+          criação de dashboards e relatórios interativos em Excel, aplicando
+          VBA, Macros e tabelas dinâmicas, otimizando rotinas e monitorando o
+          desempenho logístico e administrativo. Tenho experiência em sistemas
+          corporativos TOTVS (Linha Gemco) e integração de dados voltados à
+          análise de estoque e controle operacional. Além disso, atuo no
+          treinamento de equipes e no acompanhamento de metas, assegurando
+          consistência na execução e qualidade nos resultados. Atualmente, estou
+          em constante desenvolvimento técnico, aprimorando meus conhecimentos
+          em SQL, Python e Power BI, com foco em modelagem de dados, automação e
+          visualização estratégica, consolidando minha carreira na área de Data
+          Analytics e Inteligência de Negócios.
+        </p>
+      </div>
+    </section>
+
+    <section id="Projetos" class="Projetos">
+      <h2 class="Projetos-titulo">Meus Projetos</h2>
+
+      <div class="projetos-caixa">
+        <div class="projetos-card">
+          <img
+            src="src/Projeto-1.png"
+            alt="Projeto 1"
+            class="projetos-imagem"
+          />
+
+          <div class="caixa-textos-projetos">
+            <h3 class="info-projetos">Landing Page</h3>
+            <p class="paragrafo-projetos">
+              Landing page responsiva para restaurante desenvolvida com HTML5,
+              CSS3 e JavaScript. O projeto conta com design moderno, navegação
+              suave, menu responsivo, animações com ScrollReveal, seção de menu,
+              avaliações de clientes e área de contato, proporcionando uma
+              experiência dinâmica e intuitiva ao usuário.
+            </p>
+          </div>
+        </div>
+
+        <div class="projetos-card">
+          <img
+            src="src/Projeto-2.png"
+            alt="Projeto 2"
+            class="projetos-imagem"
+          />
+
+          <div class="caixa-textos-projetos">
+            <h3 class="info-projetos">Linktree</h3>
+            <p class="paragrafo-projetos">
+              Cartão de visitas digital inspirado no Linktree, desenvolvido com
+              HTML5, CSS3. Centraliza meus principais canais, como Portfólio,
+              GitHub, LinkedIn e WhatsApp, permitindo que recrutadores e
+              visitantes conheçam meu trabalho de forma rápida, organizada e
+              responsiva.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="Contato" class="Contato">
+      <h2 class="Contato-titulo">Entre em Contato</h2>
+      <form class="formulario-Contato" id="formulario" onsubmit="enviarWhats(event)">
+        <div class="grupo-form">
+          <input placeholder="Nome" class="campo-form" id="nome"/>
+        </div>
+
+        <div class="grupo-form">
+          <textarea
+            class="campo-form"
+            placeholder="Digite sua Mensagem" rows="6" id="mensagem"
+          ></textarea>
+        </div>
+        <button type="submit" class="botao-form">Enviar Mensagem</button>
+      </form>
+    </section>
+<script>
+
+  function enviarWhats(event){
+    event.preventDefault()
+    
+  const nome = document.getElementById('nome').value;
+  const mensagem = document.getElementById('mensagem').value;
+  const telefone = '5551980608467'
+
+  const texto = `Olá! Me chamo ${nome}, ${mensagem}`
+  const msgFormatada = encodeURIComponent(texto)
+
+  const url = `https://wa.me/${telefone}?text=${mensagem}`
+  window.open(url, '_blank')
+
+  }
+
+</script>
+
+  </body>
+</html>
